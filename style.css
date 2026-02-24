@@ -1,0 +1,379 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #131313;
+    color: #ffffff;
+    margin-left: 430px;
+}
+
+.main {
+    height: 1000px;
+    
+}
+
+.top1 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 30px;
+    padding-right: 450px;
+}
+
+a {
+    padding-left: 25px;
+}
+
+.bottom1 {
+    margin-top: 100px;
+    padding-bottom: 100px;
+    border-bottom: solid 2px rgb(163, 163, 163);
+    width: 1200px;
+}
+
+.nice {
+    font-size: 80px;
+    border-bottom: solid 5px red;
+    width: 670px;
+    
+}
+
+.based {
+    color: rgb(163, 163, 163);
+    margin-top: 40px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.contact {
+    margin-top: 50px;
+    color: #ffffff;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.3s;
+    border-bottom: solid 3px red;
+    width: 120px;
+    padding-bottom: 8px;
+}
+
+.contact:hover {
+    color: red;
+    transition: 0.3s;
+}
+
+.languages {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 80px 10px;
+    margin-top: -250px;
+    width: 1200px;
+    margin-bottom: 100px;
+    padding-bottom: 70px;
+    border-bottom: solid 2px rgb(163, 163, 163);
+    
+}
+
+/* EACH ITEM */
+.language h1 {
+    font-size: 48px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.language p {
+    font-size: 18px;
+    color: #9c9c9c;
+}
+
+.bottom2 {
+    height: 550px;
+    padding-top: 50px;
+    margin-left: -450px;
+    padding-left: 450px;
+    background-color: rgb(36, 36, 36);
+}
+
+.contact2 {
+    font-size: 80px;
+}
+
+.p1 {
+    color: rgb(180, 180, 180);
+    margin-top: 20px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.combined {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;  
+    padding-right: 450px;
+    border-bottom: solid 2px rgb(163, 163, 163);
+    padding-bottom: 50px;
+    margin-bottom: 30px;
+}
+
+.inputs {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+input {
+    padding: 10px;
+    width: 300px;
+    border: none;
+    background: transparent;
+    border-bottom: 2px solid rgb(255, 255, 255);
+    outline: none;
+    color: white;
+    transition: 0.3s;
+}
+
+.input:hover {
+    border-bottom: 2px solid rgb(1, 212, 124);
+    transition: 0.3s;
+}
+
+.txt {
+    padding: 10px;
+    width: 300px;
+    border: none;
+    background: transparent;
+    border-bottom: 2px solid rgb(255, 255, 255);
+    outline: none;
+    color: white;
+    transition: 0.3s;
+}
+
+.txt:hover {
+    border-bottom: 2px solid rgb(1, 212, 124);
+    transition: 0.3s;
+}
+
+.email {
+    padding: 10px;
+    width: 300px;
+    border: none;
+    background: transparent;
+    border-bottom: 2px solid rgb(255, 255, 255);
+    outline: none;
+    color: white;
+    transition: 0.3s;
+}
+
+.email:hover {
+    border-bottom: 2px solid rgb(1, 212, 124);
+    transition: 0.3s;
+}
+
+
+.msg {
+    padding: 10px;
+    padding-bottom: 70px;
+    width: 300px;
+    height: 70px;
+    border: none;
+    background: transparent;
+    border-bottom: 2px solid rgb(255, 255, 255);
+    outline: none;
+    color: white;
+    transition: 0.3s;
+}
+
+.msg:hover {
+    border-bottom: 2px solid rgb(1, 212, 124);
+    transition: 0.3s;
+}
+
+.contact3 {
+    margin-top: 50px;
+    color: #ffffff;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.3s;
+    border-bottom: solid 3px red;
+    width: 150px;
+    padding-bottom: 8px;
+}
+
+.contact3:hover {
+    color: red;
+    transition: 0.3s;
+}
+
+.topp {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 30px;
+    padding-right: 450px;
+    
+}
+
+span {
+    color: red;
+}
+
+.projects {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 50px;
+    padding-bottom: 70px;
+    padding-top: 30px;
+    padding-right: 150px;
+}
+
+.pro {
+    border-radius: 15px;
+    height: 250px;
+    width: 390px;
+    margin-right: 25px;
+}
+
+
+.project {
+    height: 370px;
+    width: 450px;
+    background-color: rgb(54, 54, 54);
+    display: flex;
+    padding-top: 30px;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 20px;
+    box-shadow: 1px 1px 15px 7px rgb(179, 0, 0);
+}
+
+.project h1 {
+    color: red;
+    margin-top: 10px;
+} 
+
+.h1pro {
+    font-size: 50px;
+    padding-bottom: 30px;
+}
+
+
+
+@media (max-width: 850px) {
+
+    body {
+        margin-left: 0;
+        padding: 0 20px;
+    }
+
+    /* HEADER */
+    .top1 {
+        flex-direction: column;
+        text-align: center;
+        padding-right: 0;
+        gap: 20px;
+    }
+
+    .images {
+        margin-right: 20px;
+        display: flex;
+        gap: 20px;
+        justify-content: center;
+    }
+
+    /* HERO SECTION */
+    .bottom1 {
+        width: 100%;
+        margin-top: 60px;
+        text-align: center;
+        padding-bottom: 50px;
+    }
+
+    .nice {
+        font-size: 42px;
+        width: 100%;
+    }
+
+    .based {
+        margin-top: 20px;
+    }
+
+    .contact {
+        margin: 30px auto 0 auto;
+    }
+
+    /* LANGUAGES */
+    .languages {
+        width: 100%;
+        margin: 60px 0;
+        margin-top: -450px;
+        grid-template-columns: 1fr;
+        gap: 40px;
+        text-align: center;
+    }
+
+    /* PROJECT TITLE */
+    .h1pro {
+        text-align: center;
+    }
+
+    /* PROJECTS */
+    .projects {
+        grid-template-columns: 1fr;
+        padding-right: 0;
+        gap: 30px;
+    }
+
+    .project {
+        width: 100%;
+        height: auto;
+        padding: 20px;
+    }
+
+    .pro {
+        
+    }
+
+    /* CONTACT SECTION */
+    .bottom2 {
+        margin-left: 0;
+        padding-left: 0;
+        height: auto;
+        padding: 60px 20px;
+        background-color: rgb(36, 36, 36);
+    }
+
+    .combined {
+        flex-direction: column;
+        text-align: center;
+        padding-right: 0;
+        gap: 50px;
+    }
+
+    .contact2 {
+        font-size: 42px;
+    }
+
+    .inputs {
+        align-items: center;
+    }
+
+    input,
+    .txt,
+    .email,
+    .msg {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .contact3 {
+        margin: 30px auto 0 auto;
+    }
+
+    .topp {
+        flex-direction: column;
+        padding-right: 0;
+        gap: 20px;
+        text-align: center;
+    }
+}
